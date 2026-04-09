@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Día del Idioma y Países del Mundo</title>
+
+<style>
+body{
+  font-family: 'Segoe UI', sans-serif;
+  margin:0;
+  background: linear-gradient(to right, #667eea, #764ba2);
+  color:#333;
+}
+header{
+  background: rgba(0,0,0,0.7);
+  color:white;
+  padding:20px;
+  text-align:center;
+}
+nav{
+  background:#222;
+}
+nav ul{
+  list-style:none;
+  margin:0;
+  padding:0;
+  display:flex;
+  flex-wrap:wrap;
+}
+nav ul li{
+  position:relative;
+}
+nav ul li a{
+  display:block;
+  padding:15px 20px;
+  color:white;
+  text-decoration:none;
+}
+nav ul li:hover{
+  background:#444;
+}
+nav ul li ul{
+  display:none;
+  position:absolute;
+  background:#555;
+}
+nav ul li:hover ul{
+  display:block;
+}
+section{
+  padding:30px;
+  background:white;
+  margin:20px;
+  border-radius:15px;
+  box-shadow:0 5px 15px rgba(0,0,0,0.3);
+}
+h2{
+  color:#4a148c;
+}
+img{
+  width:100%;
+  max-width:400px;
+  border-radius:15px;
+  transition: transform 0.3s;
+}
+img:hover{
+  transform: scale(1.05);
+}
+.card{
+  display:flex;
+  flex-wrap:wrap;
+  gap:20px;
+  align-items:center;
+}
+.texto{
+  max-width:600px;
+}
+footer{
+  background:#111;
+  color:white;
+  text-align:center;
+  padding:15px;
+}
+</style>
+</head>
+
+<body>
+<header>
+<h1>🌎 Día del Idioma y Culturas del Mundo</h1>
+<p>Explora la importancia del lenguaje y conoce diferentes países</p>
+</header>
+
+<nav>
+<ul>
+<li><a href="#idioma">Día del Idioma</a>
+  <ul>
+    <li><a href="#historia">Historia</a></li>
+    <li><a href="#importancia">Importancia</a></li>
+  </ul>
+</li>
+<li><a href="#paises">Países</a>
+  <ul>
+    <li><a href="#japon">Japón</a></li>
+    <li><a href="#usa">EE.UU</a></li>
+    <li><a href="#brasil">Brasil</a></li>
+    <li><a href="#colombia">Colombia</a></li>
+    <li><a href="#argentina">Argentina</a></li>
+    <li><a href="#espana">España</a></li>
+    <li><a href="#finlandia">Finlandia</a></li>
+  </ul>
+</li>
+</ul>
+</nav>
+
+<section id="idioma">
+<h2>📚 Día del Idioma</h2>
+<div class="card">
+<img src="https://upload.wikimedia.org/wikipedia/commons/1/1e/Miguel_de_Cervantes.jpg">
+<div class="texto">
+<p>El Día del Idioma Español se celebra el 23 de abril en honor a Miguel de Cervantes Saavedra, autor de "Don Quijote de la Mancha".</p>
+<h3 id="historia">Historia</h3>
+<p>Esta fecha fue elegida porque coincide con la muerte de Cervantes en 1616. También es una fecha simbólica para la literatura mundial.</p>
+<h3 id="importancia">Importancia</h3>
+<p>El idioma permite transmitir ideas, cultura y conocimientos. Es fundamental para la identidad de los pueblos y la comunicación global.</p>
+</div>
+</div>
+</section>
+
+<section id="paises">
+<h2>🌍 Países del Mundo</h2>
+
+<div class="card" id="japon">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/6e/Tokyo_Tower.jpg">
+<div class="texto">
+<h3>🇯🇵 Japón</h3>
+<p><b>Cultura:</b> Tradiciones como el origami y la ceremonia del té.</p>
+<p><b>Educación:</b> Sistema altamente disciplinado y tecnológico.</p>
+<p><b>Gastronomía:</b> Sushi, ramen, tempura.</p>
+<p><b>Escritores:</b> Haruki Murakami.</p>
+</div>
+</div>
+
+<div class="card" id="usa">
+<img src="https://upload.wikimedia.org/wikipedia/commons/a/a1/Statue_of_Liberty.jpg">
+<div class="texto">
+<h3>🇺🇸 Estados Unidos</h3>
+<p><b>Cultura:</b> Diversidad cultural y artística.</p>
+<p><b>Educación:</b> Universidades reconocidas mundialmente.</p>
+<p><b>Gastronomía:</b> Hamburguesas, hot dogs.</p>
+<p><b>Escritores:</b> Mark Twain.</p>
+</div>
+</div>
+
+<div class="card" id="brasil">
+<img src="https://upload.wikimedia.org/wikipedia/commons/9/93/Rio_de_Janeiro_City.jpg">
+<div class="texto">
+<h3>🇧🇷 Brasil</h3>
+<p><b>Cultura:</b> Carnaval y samba.</p>
+<p><b>Educación:</b> En crecimiento y desarrollo.</p>
+<p><b>Gastronomía:</b> Feijoada.</p>
+<p><b>Escritores:</b> Paulo Coelho.</p>
+</div>
+</div>
+
+<div class="card" id="colombia">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/Bogota.jpg">
+<div class="texto">
+<h3>🇨🇴 Colombia</h3>
+<p><b>Cultura:</b> Música, baile y tradiciones.</p>
+<p><b>Educación:</b> Amplia oferta universitaria.</p>
+<p><b>Gastronomía:</b> Arepas, bandeja paisa.</p>
+<p><b>Escritores:</b> Gabriel García Márquez.</p>
+</div>
+</div>
+
+<div class="card" id="argentina">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/3e/Buenos_Aires.jpg">
+<div class="texto">
+<h3>🇦🇷 Argentina</h3>
+<p><b>Cultura:</b> Tango y literatura.</p>
+<p><b>Educación:</b> Universidades públicas gratuitas.</p>
+<p><b>Gastronomía:</b> Asado.</p>
+<p><b>Escritores:</b> Jorge Luis Borges.</p>
+</div>
+</div>
+
+<div class="card" id="espana">
+<img src="https://upload.wikimedia.org/wikipedia/commons/9/9a/Madrid.jpg">
+<div class="texto">
+<h3>🇪🇸 España</h3>
+<p><b>Cultura:</b> Flamenco y fiestas.</p>
+<p><b>Educación:</b> Sistema europeo moderno.</p>
+<p><b>Gastronomía:</b> Paella, tapas.</p>
+<p><b>Escritores:</b> Miguel de Cervantes.</p>
+</div>
+</div>
+
+<div class="card" id="finlandia">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/6f/Helsinki.jpg">
+<div class="texto">
+<h3>🇫🇮 Finlandia</h3>
+<p><b>Cultura:</b> Saunas y naturaleza.</p>
+<p><b>Educación:</b> Uno de los mejores sistemas educativos del mundo.</p>
+<p><b>Gastronomía:</b> Pescados y pan negro.</p>
+<p><b>Escritores:</b> Tove Jansson.</p>
+</div>
+</div>
+
+</section>
+
+<footer>
+<p>Proyecto educativo - Página web creada por estudiante</p>
+</footer>
+
+</body>
+</html>
